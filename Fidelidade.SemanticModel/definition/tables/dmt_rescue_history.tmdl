@@ -1,0 +1,125 @@
+table dmt_rescue_history
+	lineageTag: 01e353f2-ae76-4944-a372-059d79924642
+
+	column 'Data de Criação'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 3bfa8ca3-42f3-49e8-8f08-cde7c4fbad05
+		summarizeBy: none
+		sourceColumn: Data de Criação
+
+		variation Variation
+			isDefault
+			relationship: dc98bc21-65a4-404f-a060-3b75d1704995
+			defaultHierarchy: LocalDateTable_91f74f97-2523-44a1-9d60-8325a3ee247e.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Data de Modificação'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 763c8826-ad41-4bb0-adff-78a5017b762a
+		summarizeBy: none
+		sourceColumn: Data de Modificação
+
+		variation Variation
+			isDefault
+			relationship: 3f43dc8a-d72c-4e01-9608-0a7b1f324a92
+			defaultHierarchy: LocalDateTable_a301a222-7778-4bac-a823-00d3f2789472.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Código de Reserva'
+		dataType: string
+		lineageTag: 6e28dc62-0e65-4856-a553-774bb4c90b63
+		summarizeBy: none
+		sourceColumn: Código de Reserva
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_id
+		dataType: int64
+		formatString: 0
+		lineageTag: b6841589-52e3-45f3-8eea-be8829b88bef
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column cpf
+		dataType: string
+		lineageTag: 76ae0b75-acb6-4b78-8d1f-5dccfa431fb0
+		summarizeBy: none
+		sourceColumn: cpf
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Valor Resgate'
+		dataType: double
+		lineageTag: 7e245431-2727-4b01-92d0-e383b954c338
+		summarizeBy: sum
+		sourceColumn: Valor Resgate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Valor Resgate Reserva'
+		dataType: double
+		lineageTag: 3cc7b573-2e59-4ae5-ba7a-c6b02904d038
+		summarizeBy: sum
+		sourceColumn: Valor Resgate Reserva
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Data Resgate'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 36510351-4091-44d1-aeb6-5e58b76ff51f
+		summarizeBy: none
+		sourceColumn: Data Resgate
+
+		variation Variation
+			isDefault
+			relationship: dfe1171c-46ba-44e3-94dc-49ae1e5a592a
+			defaultHierarchy: LocalDateTable_6444431b-dd58-447e-9e97-a951e6c30d0b.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column status
+		dataType: string
+		lineageTag: 1834f660-dbe7-49d7-b542-881656a422d4
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Criado por'
+		dataType: string
+		lineageTag: e945848b-9fac-45f1-8f82-a6f790adfd0c
+		summarizeBy: none
+		sourceColumn: Criado por
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Atualizado por'
+		dataType: string
+		lineageTag: 066229db-8bc5-4b64-a886-71ab37175fc2
+		summarizeBy: none
+		sourceColumn: Atualizado por
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dmt_rescue_history = m
+		mode: import
+		source =
+				let
+				    Source = Odbc.DataSource("Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi", [HierarchicalNavigation=true]),
+				    foco_bi_Database = Source{[Name="foco_bi",Kind="Database"]}[Data],
+				    public_Schema = foco_bi_Database{[Name="public",Kind="Schema"]}[Data],
+				    dmt_rescue_history_Table = public_Schema{[Name="dmt_rescue_history",Kind="Table"]}[Data]
+				in
+				    dmt_rescue_history_Table
+

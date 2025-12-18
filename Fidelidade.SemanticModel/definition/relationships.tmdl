@@ -1,0 +1,89 @@
+relationship f75b01db-92ed-4b4d-a891-ef1afa820a42
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dw_freservas.data_modificacao
+	toColumn: LocalDateTable_bffc954e-858e-41b7-aae7-05913dc4f7b1.Date
+
+relationship 91ef34a7-d2c7-4e20-a4d4-d895777f09fe
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dw_freservas.data_retirada
+	toColumn: LocalDateTable_b3c1f91e-738c-419d-bde0-8be924b42d92.Date
+
+relationship d8f5336b-c9f9-4c22-8d58-9e93983f2124
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dw_freservas.data_devolucao
+	toColumn: LocalDateTable_c7528053-e8fa-4b9f-8194-73c0aeef0b50.Date
+
+relationship 9a756f78-5d5e-42a4-a618-73c7c3d85e67
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dw_freservas.data_reserva
+	toColumn: LocalDateTable_51122132-c3d6-4257-9b23-e54895dcdaa4.Date
+
+relationship 89b6defa-c748-4853-81b3-3409b5f1d16c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dmt_accumulation_history.'Data de Criação'
+	toColumn: LocalDateTable_6fd6e9c6-3453-48dd-878e-4b686ac40747.Date
+
+relationship be0d8ed5-fd27-49cd-9ab4-df839493c771
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dmt_accumulation_history.'Data de Modificação'
+	toColumn: LocalDateTable_a233088e-7dd2-4cc3-a390-bab30417c630.Date
+
+relationship 8d4d5cfe-fb70-42e6-af55-2f92f7a3db5a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dmt_accumulation_history.'Data Expiração'
+	toColumn: LocalDateTable_daf60342-24d1-4756-8e40-f1c2f18a879b.Date
+
+relationship 20c76b9b-d048-7e97-3cf3-83b1bf26d805
+	crossFilteringBehavior: bothDirections
+	fromColumn: dmt_accumulation_history.'Código de Reserva'
+	toColumn: dw_freservas.'Código de Reserva'
+
+relationship dc98bc21-65a4-404f-a060-3b75d1704995
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dmt_rescue_history.'Data de Criação'
+	toColumn: LocalDateTable_91f74f97-2523-44a1-9d60-8325a3ee247e.Date
+
+relationship 3f43dc8a-d72c-4e01-9608-0a7b1f324a92
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dmt_rescue_history.'Data de Modificação'
+	toColumn: LocalDateTable_a301a222-7778-4bac-a823-00d3f2789472.Date
+
+relationship dfe1171c-46ba-44e3-94dc-49ae1e5a592a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dmt_rescue_history.'Data Resgate'
+	toColumn: LocalDateTable_6444431b-dd58-447e-9e97-a951e6c30d0b.Date
+
+relationship AutoDetected_4da07841-0218-49a7-913f-9bda234a274e
+	crossFilteringBehavior: bothDirections
+	fromColumn: dmt_rescue_history.'Código de Reserva'
+	toColumn: dw_freservas.'Código de Reserva'
+
+relationship 599391ef-a363-4218-816f-629809a6977e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dmt_clientes.driver_license_issue_date
+	toColumn: LocalDateTable_010702c3-1c3b-42f8-9fd2-b97be6e4e953.Date
+
+relationship 5d08c1d0-1f9e-4a9c-8b3d-a26a9d6944e1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dmt_clientes.driver_license_validate_date
+	toColumn: LocalDateTable_c65b53fb-bd1a-4b4a-96f9-b597d0e960b4.Date
+
+relationship 1ebd645a-eb3f-499a-9bea-70d1634724b1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dmt_clientes.'Data da Reserva'
+	toColumn: LocalDateTable_2e143275-b712-43d9-80c4-4a59c7583243.Date
+
+relationship bada2e12-1e5a-4cd1-b4bd-c094db715099
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dmt_clientes.'Atualização da Reserva'
+	toColumn: LocalDateTable_22f35e53-797a-4de8-8c40-8ab089ab683b.Date
+
+relationship 74ce3da8-8a8f-4de3-9ebe-96b358955b7c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dmt_clientes.'Data Nascimento'
+	toColumn: LocalDateTable_e178893c-f67f-4174-9cf9-47e4b30341af.Date
+
+relationship 7e8b2438-9271-0732-6485-fadc78dd4877
+	fromColumn: dmt_rescue_history.customer_id
+	toColumn: dmt_clientes.id
+

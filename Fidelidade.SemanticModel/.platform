@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Fidelidade"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "99be5575-5928-48db-ae09-c14bf49f0819"
+  }
+}

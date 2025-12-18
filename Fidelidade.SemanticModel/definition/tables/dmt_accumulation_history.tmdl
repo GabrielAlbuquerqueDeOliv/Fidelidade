@@ -1,0 +1,120 @@
+table dmt_accumulation_history
+	lineageTag: 8ef2de11-ec2e-4108-b759-1c0130771422
+
+	measure '% Cashback Considerado' = ```
+			
+			DIVIDE(
+			    SUM( 'dmt_accumulation_history'[Valor Cashback Acumulado] ),
+			    SUM( 'dw_freservas'[valor_reserva] )
+			)
+			
+			```
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: fab1f271-6111-41ea-8762-1a236c55234f
+
+	column 'Data de Criação'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: ad7b345f-1f26-4f52-991d-afa6e69faee4
+		summarizeBy: none
+		sourceColumn: Data de Criação
+
+		variation Variation
+			isDefault
+			relationship: 89b6defa-c748-4853-81b3-3409b5f1d16c
+			defaultHierarchy: LocalDateTable_6fd6e9c6-3453-48dd-878e-4b686ac40747.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column 'Data de Modificação'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 19884ff7-b9d8-4b4b-a13d-2b176cf63405
+		summarizeBy: none
+		sourceColumn: Data de Modificação
+
+		variation Variation
+			isDefault
+			relationship: be0d8ed5-fd27-49cd-9ab4-df839493c771
+			defaultHierarchy: LocalDateTable_a233088e-7dd2-4cc3-a390-bab30417c630.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Código de Reserva'
+		dataType: string
+		lineageTag: dd2f9098-8665-4ddc-8505-a52fd014c184
+		summarizeBy: none
+		sourceColumn: Código de Reserva
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 38a42237-b65a-43c2-b3a5-496b838b39a9
+		summarizeBy: sum
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column cpf
+		dataType: string
+		lineageTag: 7a14b86b-059d-4482-8666-2b632a908042
+		summarizeBy: none
+		sourceColumn: cpf
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Valor Cashback Acumulado'
+		dataType: double
+		lineageTag: 3313771e-55e4-417a-8edd-112d87b87389
+		summarizeBy: sum
+		sourceColumn: Valor Cashback Acumulado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Valor Pendente'
+		dataType: double
+		lineageTag: 3b62328e-b30a-4e24-af27-28d85e04142f
+		summarizeBy: sum
+		sourceColumn: Valor Pendente
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Data Expiração'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: cee75dcb-7d4e-4892-b02c-d21c5e6e7a35
+		summarizeBy: none
+		sourceColumn: Data Expiração
+
+		variation Variation
+			isDefault
+			relationship: 8d4d5cfe-fb70-42e6-af55-2f92f7a3db5a
+			defaultHierarchy: LocalDateTable_daf60342-24d1-4756-8e40-f1c2f18a879b.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	partition dmt_accumulation_history = m
+		mode: import
+		source =
+				let
+				    Source = Odbc.DataSource("Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi", [HierarchicalNavigation=true]),
+				    foco_bi_Database = Source{[Name="foco_bi",Kind="Database"]}[Data],
+				    public_Schema = foco_bi_Database{[Name="public",Kind="Schema"]}[Data],
+				    dmt_accumulation_history_Table = public_Schema{[Name="dmt_accumulation_history",Kind="Table"]}[Data]
+				in
+				    dmt_accumulation_history_Table
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

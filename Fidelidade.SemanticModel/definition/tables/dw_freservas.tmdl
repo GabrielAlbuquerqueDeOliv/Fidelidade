@@ -1,0 +1,301 @@
+table dw_freservas
+	lineageTag: 0d63097d-4275-462a-bc56-6bc4e6f74e91
+
+	column data_modificacao
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 3c89e1e3-57d6-4fbb-985d-7814ea4b1a61
+		summarizeBy: none
+		sourceColumn: data_modificacao
+
+		variation Variation
+			isDefault
+			relationship: f75b01db-92ed-4b4d-a891-ef1afa820a42
+			defaultHierarchy: LocalDateTable_bffc954e-858e-41b7-aae7-05913dc4f7b1.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column sk_dim_data
+		dataType: int64
+		formatString: 0
+		lineageTag: b0867592-1bf7-469f-be38-0f79ef22cd62
+		summarizeBy: sum
+		sourceColumn: sk_dim_data
+
+		annotation SummarizationSetBy = Automatic
+
+	column bw
+		dataType: string
+		lineageTag: c0e2f7e9-fcf7-41db-bf6b-29c59f05e490
+		summarizeBy: none
+		sourceColumn: bw
+
+		annotation SummarizationSetBy = Automatic
+
+	column dia_da_retirada
+		dataType: int64
+		formatString: 0
+		lineageTag: 3d912cc7-838b-4be7-b194-0b9fc76afd0c
+		summarizeBy: sum
+		sourceColumn: dia_da_retirada
+
+		annotation SummarizationSetBy = Automatic
+
+	column semana_retirada
+		dataType: string
+		lineageTag: d56c8907-f2bd-4043-8ffd-25479ab237a9
+		summarizeBy: none
+		sourceColumn: semana_retirada
+
+		annotation SummarizationSetBy = Automatic
+
+	column anomalia
+		dataType: string
+		lineageTag: 6bfe1999-8d59-4412-b823-8e5199ddbdcf
+		summarizeBy: none
+		sourceColumn: anomalia
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'RANGE MOD DATE'
+		dataType: int64
+		formatString: 0
+		lineageTag: c83a4acd-d77a-4f50-9d8e-81b3087a7e78
+		summarizeBy: sum
+		sourceColumn: RANGE MOD DATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column data_retirada
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 60945603-0c10-4162-acf1-f5ee4a2230c7
+		summarizeBy: none
+		sourceColumn: data_retirada
+
+		variation Variation
+			isDefault
+			relationship: 91ef34a7-d2c7-4e20-a4d4-d895777f09fe
+			defaultHierarchy: LocalDateTable_b3c1f91e-738c-419d-bde0-8be924b42d92.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column data_devolucao
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: f2b6276e-02cd-487a-9ef5-acc471682ed9
+		summarizeBy: none
+		sourceColumn: data_devolucao
+
+		variation Variation
+			isDefault
+			relationship: d8f5336b-c9f9-4c22-8d58-9e93983f2124
+			defaultHierarchy: LocalDateTable_c7528053-e8fa-4b9f-8194-73c0aeef0b50.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column data_reserva
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 5b6ee525-5ada-4069-89c2-d9d1a7824dda
+		summarizeBy: none
+		sourceColumn: data_reserva
+
+		variation Variation
+			isDefault
+			relationship: 9a756f78-5d5e-42a4-a618-73c7c3d85e67
+			defaultHierarchy: LocalDateTable_51122132-c3d6-4257-9b23-e54895dcdaa4.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column 'Código de Reserva'
+		dataType: string
+		lineageTag: e00d98da-bdf1-4225-bcbb-4f94f56cdb4e
+		summarizeBy: none
+		sourceColumn: Código de Reserva
+
+		annotation SummarizationSetBy = Automatic
+
+	column loja
+		dataType: string
+		lineageTag: 57e0ca7f-244f-49bc-8486-726cf28ca95f
+		summarizeBy: none
+		sourceColumn: loja
+
+		annotation SummarizationSetBy = Automatic
+
+	column origem
+		dataType: string
+		lineageTag: 3c6744a8-96e2-4cee-b26a-bb1a85b6d99c
+		summarizeBy: none
+		sourceColumn: origem
+
+		annotation SummarizationSetBy = Automatic
+
+	column status
+		dataType: string
+		lineageTag: d8ba4775-59ab-4b6b-bc66-3cd7346723d2
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	column tarifa
+		dataType: string
+		lineageTag: 57a74f9d-2cc9-41e1-aec4-d27774cf6f00
+		summarizeBy: none
+		sourceColumn: tarifa
+
+		annotation SummarizationSetBy = Automatic
+
+	column cdp
+		dataType: string
+		lineageTag: fee32b3f-9a0f-43ea-8931-d21a03834955
+		summarizeBy: none
+		sourceColumn: cdp
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_reserva
+		dataType: double
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: b66842a8-f459-423e-b4dd-2573ebd1e7f8
+		summarizeBy: sum
+		sourceColumn: valor_reserva
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	column ticket_medio_reserva
+		dataType: double
+		lineageTag: d11db9a8-e570-4fae-8448-2ab3a7e056ef
+		summarizeBy: sum
+		sourceColumn: ticket_medio_reserva
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column hora_reserva
+		dataType: int64
+		formatString: 0
+		lineageTag: a7461fd5-45a3-428a-bc35-ae4dcca7bd0f
+		summarizeBy: sum
+		sourceColumn: hora_reserva
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_diarias
+		dataType: int64
+		formatString: 0
+		lineageTag: 5378a02c-f775-4b03-a49d-e93b0aeedf75
+		summarizeBy: sum
+		sourceColumn: total_diarias
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_drop
+		dataType: double
+		lineageTag: 08629d1f-8552-44c1-b324-f5944e87d773
+		summarizeBy: sum
+		sourceColumn: valor_drop
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column hora_retirada
+		dataType: int64
+		formatString: 0
+		lineageTag: 8a9c6ee8-a6ac-423f-ad44-e3cc67bdc7bc
+		summarizeBy: sum
+		sourceColumn: hora_retirada
+
+		annotation SummarizationSetBy = Automatic
+
+	column hora_devolucao
+		dataType: int64
+		formatString: 0
+		lineageTag: 2129c807-0e90-4e2a-87d2-dc7825afea65
+		summarizeBy: sum
+		sourceColumn: hora_devolucao
+
+		annotation SummarizationSetBy = Automatic
+
+	column pre_pagamento
+		dataType: string
+		lineageTag: d2ed8f2f-3a29-4fcb-bb05-8f29f7c31c7c
+		summarizeBy: none
+		sourceColumn: pre_pagamento
+
+		annotation SummarizationSetBy = Automatic
+
+	column renovacao
+		dataType: string
+		lineageTag: 3dcc587f-7834-4bd6-8755-dda2b89f1a7f
+		summarizeBy: none
+		sourceColumn: renovacao
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_negocio
+		dataType: string
+		lineageTag: 8a05145c-e6e9-404f-b57a-52982457405b
+		summarizeBy: none
+		sourceColumn: tipo_negocio
+
+		annotation SummarizationSetBy = Automatic
+
+	column login
+		dataType: string
+		lineageTag: 941e7e2d-b5f3-4c94-8446-9980586b31dd
+		summarizeBy: none
+		sourceColumn: login
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoria_reserva
+		dataType: string
+		lineageTag: 36bce152-7cc0-4da5-b14d-181b6a9872b3
+		summarizeBy: none
+		sourceColumn: categoria_reserva
+
+		annotation SummarizationSetBy = Automatic
+
+	column hora_formatada
+		dataType: string
+		lineageTag: dfde50c0-6f34-441f-8be8-8076d128a8e9
+		summarizeBy: none
+		sourceColumn: hora_formatada
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dw_freservas = m
+		mode: import
+		source =
+				let
+				    Source = Odbc.DataSource("Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi", [HierarchicalNavigation=true]),
+				    foco_bi_Database = Source{[Name="foco_bi",Kind="Database"]}[Data],
+				    dw_foco_Schema = foco_bi_Database{[Name="dw_foco",Kind="Schema"]}[Data],
+				    dw_freservas_Table = dw_foco_Schema{[Name="dw_freservas",Kind="Table"]}[Data],
+				    #"Renamed Columns" = Table.RenameColumns(dw_freservas_Table,{{"codigo_reserva", "Código de Reserva"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

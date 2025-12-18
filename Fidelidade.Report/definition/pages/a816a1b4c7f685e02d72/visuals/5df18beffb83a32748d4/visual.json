@@ -1,0 +1,240 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "5df18beffb83a32748d4",
+  "position": {
+    "x": 12.349955610646745,
+    "y": 52.1442570227307,
+    "z": 0,
+    "height": 625.73108427276838,
+    "width": 1267.9287760263992,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_accumulation_history"
+                    }
+                  },
+                  "Property": "cpf"
+                }
+              },
+              "queryRef": "dmt_accumulation_history.cpf",
+              "nativeQueryRef": "cpf"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_clientes"
+                    }
+                  },
+                  "Property": "email"
+                }
+              },
+              "queryRef": "dmt_clientes.email",
+              "nativeQueryRef": "email"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_clientes"
+                    }
+                  },
+                  "Property": "nome"
+                }
+              },
+              "queryRef": "dmt_clientes.nome",
+              "nativeQueryRef": "nome"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_accumulation_history"
+                    }
+                  },
+                  "Property": "Data de Criação"
+                }
+              },
+              "queryRef": "dmt_accumulation_history.Data de Criação",
+              "nativeQueryRef": "Data de Criação"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_accumulation_history"
+                    }
+                  },
+                  "Property": "Código de Reserva"
+                }
+              },
+              "queryRef": "dmt_accumulation_history.Código de Reserva",
+              "nativeQueryRef": "Código de Reserva"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dw_freservas"
+                    }
+                  },
+                  "Property": "data_retirada"
+                }
+              },
+              "queryRef": "dw_freservas.data_retirada",
+              "nativeQueryRef": "data_retirada"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dw_freservas"
+                    }
+                  },
+                  "Property": "data_devolucao"
+                }
+              },
+              "queryRef": "dw_freservas.data_devolucao",
+              "nativeQueryRef": "data_devolucao"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dw_freservas"
+                    }
+                  },
+                  "Property": "loja"
+                }
+              },
+              "queryRef": "dw_freservas.loja",
+              "nativeQueryRef": "loja"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dw_freservas"
+                        }
+                      },
+                      "Property": "valor_reserva"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(dw_freservas.valor_reserva)",
+              "nativeQueryRef": "Sum of valor_reserva"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_accumulation_history"
+                    }
+                  },
+                  "Property": "% Cashback Considerado"
+                }
+              },
+              "queryRef": "dmt_accumulation_history.% Cashback Considerado",
+              "nativeQueryRef": "% Cashback Considerado"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dw_freservas"
+                        }
+                      },
+                      "Property": "total_diarias"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(dw_freservas.total_diarias)",
+              "nativeQueryRef": "Sum of total_diarias"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dmt_accumulation_history"
+                        }
+                      },
+                      "Property": "Valor Cashback Acumulado"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(dmt_accumulation_history.Valor Cashback Acumulado)",
+              "nativeQueryRef": "Sum of Valor Cashback Acumulado"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dmt_accumulation_history"
+                        }
+                      },
+                      "Property": "Valor Pendente"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(dmt_accumulation_history.Valor Pendente)",
+              "nativeQueryRef": "Sum of Valor Pendente"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_accumulation_history"
+                    }
+                  },
+                  "Property": "Data Expiração"
+                }
+              },
+              "queryRef": "dmt_accumulation_history.Data Expiração",
+              "nativeQueryRef": "Data Expiração"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

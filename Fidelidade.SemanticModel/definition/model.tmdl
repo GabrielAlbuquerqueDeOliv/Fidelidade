@@ -1,0 +1,37 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["dw_freservas","dmt_accumulation_history","dmt_rescue_history","dmt_clientes"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dw_freservas
+ref table DateTableTemplate_4da0cf91-fde7-4e4a-8d4e-6e13729d3b77
+ref table LocalDateTable_bffc954e-858e-41b7-aae7-05913dc4f7b1
+ref table LocalDateTable_b3c1f91e-738c-419d-bde0-8be924b42d92
+ref table LocalDateTable_c7528053-e8fa-4b9f-8194-73c0aeef0b50
+ref table LocalDateTable_51122132-c3d6-4257-9b23-e54895dcdaa4
+ref table dmt_accumulation_history
+ref table LocalDateTable_6fd6e9c6-3453-48dd-878e-4b686ac40747
+ref table LocalDateTable_a233088e-7dd2-4cc3-a390-bab30417c630
+ref table LocalDateTable_daf60342-24d1-4756-8e40-f1c2f18a879b
+ref table dmt_rescue_history
+ref table LocalDateTable_91f74f97-2523-44a1-9d60-8325a3ee247e
+ref table LocalDateTable_a301a222-7778-4bac-a823-00d3f2789472
+ref table LocalDateTable_6444431b-dd58-447e-9e97-a951e6c30d0b
+ref table dmt_clientes
+ref table LocalDateTable_010702c3-1c3b-42f8-9fd2-b97be6e4e953
+ref table LocalDateTable_c65b53fb-bd1a-4b4a-96f9-b597d0e960b4
+ref table LocalDateTable_2e143275-b712-43d9-80c4-4a59c7583243
+ref table LocalDateTable_22f35e53-797a-4de8-8c40-8ab089ab683b
+ref table LocalDateTable_e178893c-f67f-4174-9cf9-47e4b30341af
+
+ref cultureInfo en-US
+

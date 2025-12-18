@@ -1,0 +1,209 @@
+table dmt_clientes
+	lineageTag: ef91fe9b-abe8-484a-80bc-1a4525303971
+
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: 1f6a6c71-8fcb-4dd8-b717-c61b7436bb45
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column email
+		dataType: string
+		lineageTag: 78b31af4-f6fd-40df-b2a8-f1686cef9b07
+		summarizeBy: none
+		sourceColumn: email
+
+		annotation SummarizationSetBy = Automatic
+
+	column driver_license_issue_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 8121f30a-7c1e-4605-92f3-a775d43472ea
+		summarizeBy: none
+		sourceColumn: driver_license_issue_date
+
+		variation Variation
+			isDefault
+			relationship: 599391ef-a363-4218-816f-629809a6977e
+			defaultHierarchy: LocalDateTable_010702c3-1c3b-42f8-9fd2-b97be6e4e953.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column driver_license_validate_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b22d19ec-1597-4961-9d73-ca954f1cabec
+		summarizeBy: none
+		sourceColumn: driver_license_validate_date
+
+		variation Variation
+			isDefault
+			relationship: 5d08c1d0-1f9e-4a9c-8b3d-a26a9d6944e1
+			defaultHierarchy: LocalDateTable_c65b53fb-bd1a-4b4a-96f9-b597d0e960b4.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Data Usuário'
+		dataType: string
+		lineageTag: de18cf59-c47c-4164-8377-20f7b5434f34
+		summarizeBy: none
+		sourceColumn: Data Usuário
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Atualização Usuário'
+		dataType: string
+		lineageTag: 2dbb61e1-72db-4cee-869d-99848bb27312
+		summarizeBy: none
+		sourceColumn: Atualização Usuário
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Data da Reserva'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 3a7aa09f-cbc2-41ff-94f4-94f8912f8dc3
+		summarizeBy: none
+		sourceColumn: Data da Reserva
+
+		variation Variation
+			isDefault
+			relationship: 1ebd645a-eb3f-499a-9bea-70d1634724b1
+			defaultHierarchy: LocalDateTable_2e143275-b712-43d9-80c4-4a59c7583243.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Atualização da Reserva'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 10dd1385-1cf3-4af8-bf63-47c57e4fd3bb
+		summarizeBy: none
+		sourceColumn: Atualização da Reserva
+
+		variation Variation
+			isDefault
+			relationship: bada2e12-1e5a-4cd1-b4bd-c094db715099
+			defaultHierarchy: LocalDateTable_22f35e53-797a-4de8-8c40-8ab089ab683b.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo
+		dataType: string
+		lineageTag: 18f79157-6f67-485c-a2af-f886c2dee33f
+		summarizeBy: none
+		sourceColumn: tipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column nome
+		dataType: string
+		lineageTag: 29f68299-c038-48e3-89ea-079902ca4e05
+		summarizeBy: none
+		sourceColumn: nome
+
+		annotation SummarizationSetBy = Automatic
+
+	column rg
+		dataType: string
+		lineageTag: 9654f3c4-83ea-43cb-bcf7-6edb559f8be9
+		summarizeBy: none
+		sourceColumn: rg
+
+		annotation SummarizationSetBy = Automatic
+
+	column cnh
+		dataType: string
+		lineageTag: 7928ce36-8931-48c7-8774-f87b94c6833a
+		summarizeBy: none
+		sourceColumn: cnh
+
+		annotation SummarizationSetBy = Automatic
+
+	column celular1
+		dataType: string
+		lineageTag: dba845a6-f4a7-449e-bf1d-c969f5088427
+		summarizeBy: none
+		sourceColumn: celular1
+
+		annotation SummarizationSetBy = Automatic
+
+	column celular2
+		dataType: string
+		lineageTag: 3c05bfb1-4300-4f34-9a32-5725542d77b7
+		summarizeBy: none
+		sourceColumn: celular2
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Data Nascimento'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 5bb4f124-adf5-486f-88af-1893d498766b
+		summarizeBy: none
+		sourceColumn: Data Nascimento
+
+		variation Variation
+			isDefault
+			relationship: 74ce3da8-8a8f-4de3-9ebe-96b358955b7c
+			defaultHierarchy: LocalDateTable_e178893c-f67f-4174-9cf9-47e4b30341af.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column passaporte
+		dataType: string
+		lineageTag: c329d774-022d-4c1a-bcb4-a73416bdcc85
+		summarizeBy: none
+		sourceColumn: passaporte
+
+		annotation SummarizationSetBy = Automatic
+
+	column nacionalidade
+		dataType: int64
+		formatString: 0
+		lineageTag: 599c2c71-c4ab-4835-9f1d-9d5c602dc603
+		summarizeBy: sum
+		sourceColumn: nacionalidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column país
+		dataType: int64
+		formatString: 0
+		lineageTag: 11494f20-e264-416a-a727-6b05368d2df2
+		summarizeBy: sum
+		sourceColumn: país
+
+		annotation SummarizationSetBy = Automatic
+
+	column cidade
+		dataType: int64
+		formatString: 0
+		lineageTag: bfd2cc62-8ac7-427c-b554-7dd2eddfe1a7
+		summarizeBy: sum
+		sourceColumn: cidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado
+		dataType: int64
+		formatString: 0
+		lineageTag: b3d67810-d27e-41df-ba78-803f0f7bf4dc
+		summarizeBy: sum
+		sourceColumn: estado
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dmt_clientes = m
+		mode: import
+		source =
+				let
+				    Source = Odbc.DataSource("Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi", [HierarchicalNavigation=true]),
+				    foco_bi_Database = Source{[Name="foco_bi",Kind="Database"]}[Data],
+				    public_Schema = foco_bi_Database{[Name="public",Kind="Schema"]}[Data],
+				    dmt_clientes_Table = public_Schema{[Name="dmt_clientes",Kind="Table"]}[Data]
+				in
+				    dmt_clientes_Table
+

@@ -1,0 +1,207 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "f7ef0839d2fef381cb2f",
+  "position": {
+    "x": 9.6055210305030236,
+    "y": 0,
+    "z": 0,
+    "height": 526.93143938759442,
+    "width": 1088.1683110269855,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_rescue_history"
+                    }
+                  },
+                  "Property": "cpf"
+                }
+              },
+              "queryRef": "dmt_rescue_history.cpf",
+              "nativeQueryRef": "cpf"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_clientes"
+                    }
+                  },
+                  "Property": "email"
+                }
+              },
+              "queryRef": "dmt_clientes.email",
+              "nativeQueryRef": "email"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_clientes"
+                    }
+                  },
+                  "Property": "nome"
+                }
+              },
+              "queryRef": "dmt_clientes.nome",
+              "nativeQueryRef": "nome"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dw_freservas"
+                    }
+                  },
+                  "Property": "data_reserva"
+                }
+              },
+              "queryRef": "dw_freservas.data_reserva",
+              "nativeQueryRef": "data_reserva"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_rescue_history"
+                    }
+                  },
+                  "Property": "status"
+                }
+              },
+              "queryRef": "dmt_rescue_history.status",
+              "nativeQueryRef": "status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dmt_rescue_history"
+                    }
+                  },
+                  "Property": "Código de Reserva"
+                }
+              },
+              "queryRef": "dmt_rescue_history.Código de Reserva",
+              "nativeQueryRef": "Código de Reserva"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dw_freservas"
+                    }
+                  },
+                  "Property": "data_retirada"
+                }
+              },
+              "queryRef": "dw_freservas.data_retirada",
+              "nativeQueryRef": "data_retirada"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dw_freservas"
+                    }
+                  },
+                  "Property": "data_devolucao"
+                }
+              },
+              "queryRef": "dw_freservas.data_devolucao",
+              "nativeQueryRef": "data_devolucao"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dw_freservas"
+                    }
+                  },
+                  "Property": "loja"
+                }
+              },
+              "queryRef": "dw_freservas.loja",
+              "nativeQueryRef": "loja"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dw_freservas"
+                        }
+                      },
+                      "Property": "valor_reserva"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(dw_freservas.valor_reserva)",
+              "nativeQueryRef": "Sum of valor_reserva"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dw_freservas"
+                        }
+                      },
+                      "Property": "total_diarias"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(dw_freservas.total_diarias)",
+              "nativeQueryRef": "Sum of total_diarias"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dmt_rescue_history"
+                        }
+                      },
+                      "Property": "Valor Resgate"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(dmt_rescue_history.Valor Resgate)",
+              "nativeQueryRef": "Sum of Valor Resgate"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
