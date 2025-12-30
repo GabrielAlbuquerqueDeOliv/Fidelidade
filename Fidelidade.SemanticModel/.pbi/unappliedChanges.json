@@ -1,0 +1,98 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/semanticModel/unappliedChanges/1.0.0/schema.json",
+  "conceptualSchemaSettings": {},
+  "queries": [
+    {
+      "name": "dw_freservas",
+      "lineageTag": "0d63097d-4275-462a-bc56-6bc4e6f74e91",
+      "navigationStepName": "Navigation",
+      "text": [
+        "let",
+        "    Source = Odbc.DataSource(\"Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi\", [HierarchicalNavigation=true]),",
+        "    foco_bi_Database = Source{[Name=\"foco_bi\",Kind=\"Database\"]}[Data],",
+        "    dw_foco_Schema = foco_bi_Database{[Name=\"dw_foco\",Kind=\"Schema\"]}[Data],",
+        "    dw_freservas_Table = dw_foco_Schema{[Name=\"dw_freservas\",Kind=\"Table\"]}[Data],",
+        "    #\"Renamed Columns\" = Table.RenameColumns(dw_freservas_Table,{{\"codigo_reserva\", \"Código de Reserva\"}})",
+        "in",
+        "    #\"Renamed Columns\""
+      ],
+      "isDirectQuery": false,
+      "lastLoadedAsTableFormulaText": "{\"IncludesReferencedQueries\":false,\"RootFormulaText\":\"let\\n    Source = Odbc.DataSource(\\\"Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi\\\", [HierarchicalNavigation=true]),\\n    foco_bi_Database = Source{[Name=\\\"foco_bi\\\",Kind=\\\"Database\\\"]}[Data],\\n    dw_foco_Schema = foco_bi_Database{[Name=\\\"dw_foco\\\",Kind=\\\"Schema\\\"]}[Data],\\n    dw_freservas_Table = dw_foco_Schema{[Name=\\\"dw_freservas\\\",Kind=\\\"Table\\\"]}[Data],\\n    #\\\"Renamed Columns\\\" = Table.RenameColumns(dw_freservas_Table,{{\\\"codigo_reserva\\\", \\\"Código de Reserva\\\"}})\\nin\\n    #\\\"Renamed Columns\\\"\",\"ReferencedQueriesFormulaText\":{}}",
+      "loadAsTableDisabled": false,
+      "resultType": "Table",
+      "isHidden": false
+    },
+    {
+      "name": "dmt_accumulation_history",
+      "lineageTag": "8ef2de11-ec2e-4108-b759-1c0130771422",
+      "navigationStepName": "Navigation",
+      "text": [
+        "let",
+        "    Source = Odbc.DataSource(\"Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi\", [HierarchicalNavigation=true]),",
+        "    foco_bi_Database = Source{[Name=\"foco_bi\",Kind=\"Database\"]}[Data],",
+        "    public_Schema = foco_bi_Database{[Name=\"public\",Kind=\"Schema\"]}[Data],",
+        "    dmt_accumulation_history_Table = public_Schema{[Name=\"dmt_accumulation_history\",Kind=\"Table\"]}[Data]",
+        "in",
+        "    dmt_accumulation_history_Table"
+      ],
+      "isDirectQuery": false,
+      "lastLoadedAsTableFormulaText": "{\"IncludesReferencedQueries\":false,\"RootFormulaText\":\"let\\n    Source = Odbc.DataSource(\\\"Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi\\\", [HierarchicalNavigation=true]),\\n    foco_bi_Database = Source{[Name=\\\"foco_bi\\\",Kind=\\\"Database\\\"]}[Data],\\n    public_Schema = foco_bi_Database{[Name=\\\"public\\\",Kind=\\\"Schema\\\"]}[Data],\\n    dmt_accumulation_history_Table = public_Schema{[Name=\\\"dmt_accumulation_history\\\",Kind=\\\"Table\\\"]}[Data]\\nin\\n    dmt_accumulation_history_Table\",\"ReferencedQueriesFormulaText\":{}}",
+      "loadAsTableDisabled": false,
+      "resultType": "Table",
+      "isHidden": false
+    },
+    {
+      "name": "dmt_rescue_history",
+      "lineageTag": "01e353f2-ae76-4944-a372-059d79924642",
+      "text": [
+        "let",
+        "    Source = Odbc.DataSource(\"Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi\", [HierarchicalNavigation=true]),",
+        "    foco_bi_Database = Source{[Name=\"foco_bi\",Kind=\"Database\"]}[Data],",
+        "    public_Schema = foco_bi_Database{[Name=\"public\",Kind=\"Schema\"]}[Data],",
+        "    dmt_rescue_history_Table = public_Schema{[Name=\"dmt_rescue_history\",Kind=\"Table\"]}[Data]",
+        "in",
+        "    dmt_rescue_history_Table"
+      ],
+      "isDirectQuery": false,
+      "lastLoadedAsTableFormulaText": "{\"IncludesReferencedQueries\":false,\"RootFormulaText\":\"let\\n    Source = Odbc.DataSource(\\\"Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi\\\", [HierarchicalNavigation=true]),\\n    foco_bi_Database = Source{[Name=\\\"foco_bi\\\",Kind=\\\"Database\\\"]}[Data],\\n    public_Schema = foco_bi_Database{[Name=\\\"public\\\",Kind=\\\"Schema\\\"]}[Data],\\n    dmt_rescue_history_Table = public_Schema{[Name=\\\"dmt_rescue_history\\\",Kind=\\\"Table\\\"]}[Data]\\nin\\n    dmt_rescue_history_Table\",\"ReferencedQueriesFormulaText\":{}}",
+      "loadAsTableDisabled": false,
+      "resultType": "Unknown",
+      "isHidden": false
+    },
+    {
+      "name": "dmt_clientes",
+      "lineageTag": "ef91fe9b-abe8-484a-80bc-1a4525303971",
+      "text": [
+        "let",
+        "    Source = Odbc.DataSource(\"Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi\", [HierarchicalNavigation=true]),",
+        "    foco_bi_Database = Source{[Name=\"foco_bi\",Kind=\"Database\"]}[Data],",
+        "    public_Schema = foco_bi_Database{[Name=\"public\",Kind=\"Schema\"]}[Data],",
+        "    dmt_clientes_Table = public_Schema{[Name=\"dmt_clientes\",Kind=\"Table\"]}[Data]",
+        "in",
+        "    dmt_clientes_Table"
+      ],
+      "isDirectQuery": false,
+      "lastLoadedAsTableFormulaText": "{\"IncludesReferencedQueries\":false,\"RootFormulaText\":\"let\\n    Source = Odbc.DataSource(\\\"Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi\\\", [HierarchicalNavigation=true]),\\n    foco_bi_Database = Source{[Name=\\\"foco_bi\\\",Kind=\\\"Database\\\"]}[Data],\\n    public_Schema = foco_bi_Database{[Name=\\\"public\\\",Kind=\\\"Schema\\\"]}[Data],\\n    dmt_clientes_Table = public_Schema{[Name=\\\"dmt_clientes\\\",Kind=\\\"Table\\\"]}[Data]\\nin\\n    dmt_clientes_Table\",\"ReferencedQueriesFormulaText\":{}}",
+      "loadAsTableDisabled": false,
+      "resultType": "Unknown",
+      "isHidden": false
+    },
+    {
+      "name": "dmt_contratos",
+      "text": [
+        "let",
+        "    Source = Odbc.DataSource(\"Driver={PostgreSQL Unicode(x64)}; Server=focobi01.cvgc7yeubgns.us-east-1.rds.amazonaws.com; Port=5432; Database=foco_bi\", [HierarchicalNavigation=true]),",
+        "    foco_bi_Database = Source{[Name=\"foco_bi\",Kind=\"Database\"]}[Data],",
+        "    public_Schema = foco_bi_Database{[Name=\"public\",Kind=\"Schema\"]}[Data],",
+        "    dmt_contratos_Table = public_Schema{[Name=\"dmt_contratos\",Kind=\"Table\"]}[Data]",
+        "in",
+        "    dmt_contratos_Table"
+      ],
+      "isDirectQuery": false,
+      "resultType": "Unknown"
+    }
+  ],
+  "queryGroups": [],
+  "culture": "pt-BR",
+  "firewallEnabled": true
+}
